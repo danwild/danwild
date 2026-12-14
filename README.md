@@ -13,7 +13,7 @@ Senior AI / Software Engineer and founder of [Total Parks](https://totalparks.co
 
 **2.3M+ downloads · 2,000+ GitHub stars · 500+ forks**
 
-Creator of [leaflet-velocity](https://github.com/onaci/leaflet-velocity), adopted by [NASA/JPL](https://nasa-ammos.github.io/MMGIS/configure/layers/velocity), [Project Jupyter](https://github.com/jupyter-widgets/ipyleaflet) and hundreds of downstream projects, with **over 1.2M npm downloads**.
+Creator of [leaflet-velocity](https://github.com/onaci/leaflet-velocity), adopted by **400+ projects**, including [NASA/JPL](https://nasa-ammos.github.io/MMGIS/configure/layers/velocity), [Project Jupyter](https://github.com/jupyter-widgets/ipyleaflet), with **over 1.2M npm downloads**.
 
 Most of my recent commercial engineering work is private.
 
