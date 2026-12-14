@@ -7,7 +7,7 @@ Senior AI / Software Engineer and founder of [Total Parks](https://totalparks.co
 ### Recent work
 
 - **Total Parks** — Founder and architect. Production MCP tooling, agent evaluation frameworks, semantic search, PostgreSQL infrastructure and autonomous engineering workflows.
-- **Sciansa** — A lead engineer on CSIRO's AI-for-science platform, developed in collaboration with Google and used by 3,000+ scientists.
+- **Sciansa** — A lead engineer on CSIRO's AI-for-science platform, developed in collaboration with Google and used by 3,000+ scientists to run 12,000+ workflows.
 
 ### Engineering interests
 
